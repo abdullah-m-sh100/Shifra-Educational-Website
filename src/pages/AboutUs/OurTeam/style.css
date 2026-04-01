@@ -1,0 +1,79 @@
+.OurTeam .team {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  column-gap: 40px;
+  row-gap: 80px;
+}
+.OurTeam .team .card {
+  position: relative;
+  transition: 0.3s;
+}
+.OurTeam .team .card:hover {
+  transform: translateY(-10px);
+}
+.OurTeam .team .card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: -50px;
+  border: 2px solid white;
+  box-shadow: 0 0 7px 2px #00000038;
+}
+
+.OurTeam .team .card .info {
+  padding: 10px 20px;
+  padding-top: 40px;
+  box-shadow: 0 4px 7px 1px #00000038;
+  border-radius: 5px;
+  text-align: center;
+}
+.OurTeam .team .card .name {
+  font-weight: 500;
+  line-height: 1;
+  color: #001b4a;
+  width: fit-content;
+  margin: auto;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #001b4a;
+}
+.OurTeam .team .card p {
+  font-weight: 500;
+}
+
+.OurTeam .sevres {
+  margin-top: 80px;
+  margin-bottom: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.OurTeam .sevres .sevres-card {
+  box-shadow: 0 4px 7px 1px #00000038;
+
+  width: 250px;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+
+  border-radius: 5px;
+}
+.OurTeam .sevres .sevres-card img {
+  margin-bottom: 5px;
+}
+.OurTeam .sevres .sevres-card .name {
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 300;
+}
+.OurTeam .sevres .sevres-card .numbers {
+  font-size: 24px;
+  font-weight: 600;
+  color: #001b4a;
+}

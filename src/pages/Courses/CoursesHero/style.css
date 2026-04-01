@@ -1,0 +1,66 @@
+.Courses-hero {
+  min-height: 100vh;
+}
+
+.Courses-hero img {
+  width: 100%;
+}
+
+.Courses-hero .container {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.Courses-hero .container .texts p {
+  padding: 0 50px;
+  font-size: 50px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #001b4a;
+}
+
+.Courses-hero .container .texts button {
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 18px;
+  border: none;
+  background-color: #001b4a;
+  color: white;
+  display: block;
+  margin: 30px auto 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Courses-hero .container .texts button:hover {
+  scale: 1.1;
+}
+
+@media (max-width: 768px) {
+  .Courses-hero .container .texts p {
+    font-size: 32px;
+    padding: 0 20px;
+  }
+
+  .Courses-hero .container .texts button {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Courses-hero .container {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .Courses-hero .container .texts p {
+    font-size: 22px;
+    padding: 0 10px;
+    text-align: center;
+  }
+
+  .Courses-hero .container .texts button {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}

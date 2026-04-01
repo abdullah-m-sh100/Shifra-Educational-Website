@@ -1,0 +1,43 @@
+.Hero_image {
+  min-height: 100vh;
+}
+.Hero_image img {
+  height: 100%;
+}
+.AboutUs-hero .texts-contents {
+  padding: 80px 0;
+}
+.AboutUs-hero .texts-contents h3 {
+  text-align: center;
+  width: 100%;
+  font-size: 48px;
+  font-weight: 600;
+  color: #001b4a;
+}
+.AboutUs-hero .texts-contents > p {
+  max-width: 90%;
+  margin: auto;
+  margin-bottom: 50px;
+  text-align: center;
+  line-height: 1.6;
+  font-weight: 500;
+}
+.AboutUs-hero .texts-contents .Hero-Row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(47%, 1fr));
+  gap: 40px;
+}
+.AboutUs-hero .texts-contents .Hero-Row .card {
+  text-align: center;
+  padding:10px 20px 20px ;
+  border-color: white;
+  box-shadow:  0 0 10px 2px #00000040;
+  border-radius: 5px;
+}
+.AboutUs-hero .texts-contents .Hero-Row h2 {
+  color: #00447a;
+  font-weight: 600;
+}
+.AboutUs-hero .texts-contents .Hero-Row p{
+    color: black;
+}

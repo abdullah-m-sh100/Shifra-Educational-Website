@@ -1,0 +1,125 @@
+.LastSection {
+  margin-top: 40px;
+  margin-bottom: 80px;
+}
+
+.LastSection .what-learn h1,
+.LastSection .student-reviews h1 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #001b4a;
+  margin-bottom: 16px;
+}
+
+.LastSection .what-learn ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.LastSection .what-learn ul li {
+  font-size: 0.95rem;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.LastSection .what-learn ul li::before {
+  content: "•";
+  font-size: 1.2rem;
+  color: #1a1a2e;
+}
+
+.LastSection .student-reviews .reviews-list {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e0e4f0;
+  overflow: hidden;
+}
+
+.LastSection .student-reviews .review-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px 24px;
+  border-bottom: 1px solid #eee;
+  position: relative;
+}
+
+.LastSection .student-reviews .review-item:last-child {
+  border-bottom: none;
+}
+
+.LastSection .student-reviews .review-item img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.LastSection .student-reviews .review-content {
+  flex: 1;
+}
+
+.LastSection .student-reviews .review-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.LastSection .student-reviews .review-header h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.LastSection .student-reviews .stars {
+  display: flex;
+  gap: 2px;
+  color: #ddd;
+  font-size: 1rem;
+}
+
+.LastSection .student-reviews .stars .filled {
+  color: #FBBF24;
+}
+
+.LastSection .student-reviews .review-content p {
+  font-size: 0.88rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.LastSection .student-reviews .time {
+  font-size: 0.78rem;
+  color: #aaa;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .LastSection .student-reviews .review-item {
+    padding: 16px;
+  }
+
+  .LastSection .student-reviews .review-item img {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (max-width: 480px) {
+  .LastSection .what-learn h1,
+  .LastSection .student-reviews h1 {
+    font-size: 1.3rem;
+  }
+
+  .LastSection .student-reviews .review-header {
+    flex-wrap: wrap;
+  }
+}

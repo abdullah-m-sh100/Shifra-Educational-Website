@@ -1,0 +1,49 @@
+
+.choose_section .container {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.choose_section .container h1 {
+  text-align: center;
+  color: #001b4a;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 50px;
+}
+.choose_section .container .choose_section_contents {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: 40px;
+}
+.choose_section .container .choose_section_contents .choose_section_card {
+  width: 220px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  transition: 0.3s;
+}
+.choose_section .container .choose_section_contents .choose_section_card:hover {
+  transform: translateY(-10px);
+}
+.choose_section .container .choose_section_contents .image {
+  width: 145px;
+  height: 100px;
+  background-color: #d9d9d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+.choose_section .container .choose_section_contents button {
+  border-radius: 8px;
+  width: 100%;
+  padding: 10px 20px;
+  border: none;
+  font-size: 18px;
+  color: white;
+  background: #e1af00;
+}

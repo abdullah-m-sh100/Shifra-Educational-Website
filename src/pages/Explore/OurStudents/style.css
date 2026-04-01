@@ -1,0 +1,31 @@
+.students_say_section .container {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.students_say_section h1 {
+  color: #001b4a;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 40px;
+}
+
+.students_say_section .students_say_section_contents {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.students_say_section .students_say_section_contents .students_say-card {
+  max-width: 200px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+.students_say_section .students_say_section_contents .students_say-card img {
+  border-radius: 50%;
+}

@@ -1,0 +1,55 @@
+.hero {
+  min-height: 100vh;
+  background-color: #b3bfcb;
+  position: relative;
+}
+.hero::after {
+  content: "";
+  width: 100%;
+  height: 100px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background-color: #aab3bf;
+}
+.hero .container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+.hero .texts {
+  width: 50%;
+}
+.hero .texts h1 {
+  line-height: 1.3;
+  font-size: 48px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: #001b4a;
+}
+.hero .texts h1 span {
+  color: #e1af00;
+}
+.hero .texts p {
+  margin-bottom: 10px;
+}
+.hero .texts button {
+  gap: 10px;
+  padding: 15px 30px;
+  border-radius: 30px;
+  border: none;
+  background: #001b4a;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.hero .texts button:hover {
+  scale: 1.1;
+}
+.hero .container .image {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+}

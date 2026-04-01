@@ -1,0 +1,74 @@
+ .curriculum {
+  margin-top: 40px;
+}
+
+ .curriculum h1 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
+
+ .curriculum .curriculum-list {
+  border: 1px solid #e0e4f0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: white;
+}
+
+ .curriculum .curriculum-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  border-bottom: 1px solid #eee;
+}
+
+ .curriculum .curriculum-item:last-child {
+  border-bottom: none;
+}
+
+ .curriculum .curriculum-item .left h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+ .curriculum .curriculum-item .left span {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+ .curriculum .curriculum-item .right span {
+  font-size: 0.9rem;
+  color: #555;
+  font-weight: 500;
+}
+
+ .curriculum .curriculum-item .right .preview {
+  color: #888;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+   .curriculum .curriculum-item {
+    padding: 14px 16px;
+  }
+
+   .curriculum .curriculum-item .left h3 {
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 480px) {
+   .curriculum h1 {
+    font-size: 1.4rem;
+  }
+
+   .curriculum .curriculum-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
