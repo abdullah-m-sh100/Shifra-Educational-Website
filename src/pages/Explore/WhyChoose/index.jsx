@@ -1,17 +1,20 @@
 import "./style.css";
+import image_1 from "../../../assets/why_choose_section/why-choose-1.png"
+import image_2 from "../../../assets/why_choose_section/why-choose-2.png"
+import image_3 from "../../../assets/why_choose_section/why-choose-3.png"
 
 export default function WhyChoose() {
   let WhyChoose_info = [
     {
-      image: "/src/assets/why_choose_section/why-choose-1.png",
+      image:image_1,
       button: "Expert Instructors",
     },
     {
-      image: "/src/assets/why_choose_section/why-choose-2.png",
+      image: image_2,
       button: "Interactive Content",
     },
     {
-      image: "/src/assets/why_choose_section/why-choose-3.png",
+      image: image_3,
       button: "Fast technical support",
     },
   ];

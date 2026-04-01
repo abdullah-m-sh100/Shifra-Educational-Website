@@ -1,10 +1,11 @@
 import "./style.css";
+import hero_image from "../../../assets/hero_3.jpg";
 
 export default function Hero() {
   return (
     <div className="AboutUs-hero">
       <div className="Hero_image">
-        <img src="/src/assets/hero_3.jpg" alt="" />
+        <img src={hero_image} alt="" />
       </div>
       <div className="container">
         <div className="texts-contents">

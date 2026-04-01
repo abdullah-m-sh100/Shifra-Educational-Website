@@ -1,9 +1,11 @@
 import './style.css'
+import hero_image from "../../../assets/hero_2.png"
+
 
 export default function CoursesHero() {
   return (
         <section className="Courses-hero">
-      <img src="/src/assets/hero_2.png" alt="" />
+      <img src={hero_image} alt="" />
       <div className="container">
         <div className="texts">
           <p>

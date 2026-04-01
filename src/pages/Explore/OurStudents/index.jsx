@@ -1,34 +1,39 @@
 import "./style.css";
+import student_1 from '../../../assets/students_section/student-1.png'
+import student_2 from '../../../assets/students_section/student-2.png'
+import student_3 from '../../../assets/students_section/student-3.png'
+import student_4 from '../../../assets/students_section/student-4.png'
+import student_5 from '../../../assets/students_section/student-5.png'
 
 export default function OurStudents() {
   let students_say_card_info = [
     {
       id: 1,
-      image: "/src/assets/students_section/student-1.png",
+      image: student_1,
       description:
         "The lessons were clear and easy to follow. I was able to understand the topics much faster",
     },
     {
       id: 2,
-      image: "/src/assets/students_section/student-2.png",
+      image: student_2,
       description:
         "This platform made learning fun and simple. I truly noticed a big improvement in my skills",
     },
     {
       id: 3,
-      image: "/src/assets/students_section/student-3.png",
+      image: student_3,
       description:
         "I love the flexibility  I can revisit the courses anytime I need to refresh my knowledge.",
     },
     {
       id: 4,
-      image: "/src/assets/students_section/student-4.png",
+      image: student_4,
       description:
         "The experience completely changed how I view learning. I feel more confident now",
     },
     {
       id: 5,
-      image: "/src/assets/students_section/student-5.png",
+      image: student_5,
       description:
         "The content is well-structured and very practical. It feels like learning directly from an expert",
     },

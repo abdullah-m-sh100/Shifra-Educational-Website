@@ -1,32 +1,33 @@
+import { avatar_user } from "../../../mock/data";
 import "./style.css";
 
 export default function OurTeam() {
   let team = [
     {
       id: 1,
-      image: "/src/assets/users/user-1.jpg",
-      name: "Ahmed Khalil",
+      image: avatar_user[0].image,
+      name: avatar_user[0].name,
       specialty: "Senior Product Designer",
       years: "+7  years experience",
     },
     {
       id: 2,
-      image: "/src/assets/users/user-2.jpg",
-      name: "Sara Ali",
+      image: avatar_user[3].image,
+      name: avatar_user[3].name,
       specialty: "Head of Marketing ",
       years: " +5 years experience",
     },
     {
       id: 3,
-      image: "/src/assets/users/user-3.jpg",
-      name: "Mohamed Khalid",
+      image: avatar_user[2].image,
+      name: avatar_user[2].name,
       specialty: "Lead Developer",
       years: "+7 years experience",
     },
     {
       id: 4,
-      image: "/src/assets/users/user-4.jpg",
-      name: "Aya eyad",
+      image: avatar_user[1].image,
+      name: avatar_user[1].name,
       specialty: "UI/UX Designer",
       years: "+3  years experience",
     },

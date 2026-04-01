@@ -1,29 +1,60 @@
-let avatar_user = [
-  { image: "/src/assets/users/user-1.jpg" ,
-    name:"Ahmed Khalil",
-    years:7,
-    job_title:"Senior Product Designer"
-  },  
-  { image: "/src/assets/users/user-2.jpg" ,
-    name:"Aya eyad",
-    years:5,
-    job_title:"Head of Marketing"
+import user1 from '../assets/users/user-1.jpg'
+import user2 from '../assets/users/user-2.jpg'
+import user3 from '../assets/users/user-3.jpg'
+import user4 from '../assets/users/user-4.jpg'
+
+import course1 from '../assets/courses/image-1.png'
+import course2 from '../assets/courses/image-2.png'
+import course3 from '../assets/courses/image-3.png'
+import course4 from '../assets/courses/image-4.png'
+import course5 from '../assets/courses/image-5.png'
+import course6 from '../assets/courses/image-6.png'
+import course7 from '../assets/courses/image-7.png'
+import course8 from '../assets/courses/image-8.png'
+import course9 from '../assets/courses/image-9.png'
+import course10 from '../assets/courses/image-10.png'
+import course11 from '../assets/courses/image-11.png'
+import course12 from '../assets/courses/image-12.png'
+import course13 from '../assets/courses/image-13.png'
+import course14 from '../assets/courses/image-14.png'
+import course15 from '../assets/courses/image-15.png'
+import course16 from '../assets/courses/image-16.png'
+import course17 from '../assets/courses/image-17.png'
+import course18 from '../assets/courses/image-18.png'
+import course19 from '../assets/courses/image-19.png'
+import course20 from '../assets/courses/image-20.png'
+
+export let avatar_user = [
+  { 
+    image: user1, // استخدام المتغير مباشرة
+    name: "Ahmed Khalil",
+    years: 7,
+    job_title: "Senior Product Designer"
+  },   
+  { 
+    image: user2, 
+    name: "Aya eyad",
+    years: 5,
+    job_title: "Head of Marketing"
   }, 
-  { image: "/src/assets/users/user-3.jpg" ,
-    name:"Mohamed Khalid",
-    years:6,
-    job_title:"Lead Developer"
-  },  
-  { image: "/src/assets/users/user-4.jpg" ,
-    name:"Sara Ali",
-    years:3,
-    job_title:"UI/UX Designer"
-  },  
+  { 
+    image: user3, 
+    name: "Mohamed Khalid",
+    years: 6,
+    job_title: "Lead Developer"
+  },   
+  { 
+    image: user4, 
+    name: "Sara Ali",
+    years: 3,
+    job_title: "UI/UX Designer"
+  },   
 ]
+
 export const Courses = [
   {
     id: 1,
-    image: "/src/assets/courses/image-1.png",
+    image: course1,
     avatar: avatar_user[0],
     course_title: "UI_UX Fundamentals",
     category: "design_courses",
@@ -34,7 +65,7 @@ export const Courses = [
   },
   {
     id: 2,
-    image: "/src/assets/courses/image-2.png",
+    image: course2,
     avatar: avatar_user[1],
     course_title: "Motion Graphic",
     category: "design_courses",
@@ -45,7 +76,7 @@ export const Courses = [
   },
   {
     id: 3,
-    image: "/src/assets/courses/image-3.png",
+    image: course3,
     avatar: avatar_user[2],
     course_title: "Graphic Design",
     category: "design_courses",
@@ -56,7 +87,7 @@ export const Courses = [
   },
   {
     id: 4,
-    image: "/src/assets/courses/image-4.png",
+    image: course4,
     avatar: avatar_user[3],
     course_title: "Video montage",
     category: "design_courses",
@@ -67,7 +98,7 @@ export const Courses = [
   },
   {
     id: 5,
-    image: "/src/assets/courses/image-9.png",
+    image: course9,
     avatar: avatar_user[0],
     course_title: "React.js Essentials",
     category: "web-development",
@@ -78,7 +109,7 @@ export const Courses = [
   },
   {
     id: 6,
-    image: "/src/assets/courses/image-10.png",
+    image: course10,
     avatar: avatar_user[1],
     course_title: "Full-Stack Development",
     category: "web-development",
@@ -89,7 +120,7 @@ export const Courses = [
   },
   {
     id: 7,
-    image: "/src/assets/courses/image-11.png",
+    image: course11,
     avatar: avatar_user[2],
     course_title: "Database Management",
     category: "web-development",
@@ -100,7 +131,7 @@ export const Courses = [
   },
   {
     id: 8,
-    image: "/src/assets/courses/image-12.png",
+    image: course12,
     avatar: avatar_user[3],
     course_title: "Front-End Development",
     category: "web-development",
@@ -111,7 +142,7 @@ export const Courses = [
   },
   {
     id: 9,
-    image: "/src/assets/courses/image-5.png",
+    image: course5,
     avatar: avatar_user[0],
     course_title: "Digital Marketing",
     category: "marketing",
@@ -122,7 +153,7 @@ export const Courses = [
   },
   {
     id: 10,
-    image: "/src/assets/courses/image-6.png",
+    image: course6,
     avatar: avatar_user[1],
     course_title: "Social Media Marketing",
     category: "marketing",
@@ -133,7 +164,7 @@ export const Courses = [
   },
   {
     id: 11,
-    image: "/src/assets/courses/image-7.png",
+    image: course7,
     avatar: avatar_user[2],
     course_title: "Content Marketing",
     category: "marketing",
@@ -144,7 +175,7 @@ export const Courses = [
   },
   {
     id: 12,
-    image: "/src/assets/courses/image-8.png",
+    image: course8,
     avatar: avatar_user[3],
     course_title: "Google Ads & Analytics",
     category: "marketing",
@@ -155,7 +186,7 @@ export const Courses = [
   },
   {
     id: 13,
-    image: "/src/assets/courses/image-13.png",
+    image: course13,
     avatar: avatar_user[0],
     course_title: "Ethical Hacking",
     category: "cyber-security",
@@ -166,9 +197,9 @@ export const Courses = [
   },
   {
     id: 14,
-    image: "/src/assets/courses/image-14.png",
+    image: course14,
     avatar: avatar_user[1],
-    course_title: "Network Security ",
+    course_title: "Network Security",
     category: "cyber-security",
     lessons: 40,
     students: 500,
@@ -177,7 +208,7 @@ export const Courses = [
   },
   {
     id: 15,
-    image: "/src/assets/courses/image-15.png",
+    image: course15,
     avatar: avatar_user[2],
     course_title: "Cyber Security for Web",
     category: "cyber-security",
@@ -188,7 +219,7 @@ export const Courses = [
   },
   {
     id: 16,
-    image: "/src/assets/courses/image-16.png",
+    image: course16,
     avatar: avatar_user[3],
     course_title: "Cyber Security Basic",
     category: "cyber-security",
@@ -199,7 +230,7 @@ export const Courses = [
   },
   {
     id: 17,
-    image: "/src/assets/courses/image-17.png",
+    image: course17,
     avatar: avatar_user[0],
     course_title: "Content Writing Basic",
     category: "content-writing",
@@ -210,7 +241,7 @@ export const Courses = [
   },
   {
     id: 18,
-    image: "/src/assets/courses/image-18.png",
+    image: course18,
     avatar: avatar_user[1],
     course_title: "SEO Writing",
     category: "content-writing",
@@ -221,9 +252,9 @@ export const Courses = [
   },
   {
     id: 19,
-    image: "/src/assets/courses/image-19.png",
+    image: course19,
     avatar: avatar_user[2],
-    course_title: "Blog & Article Writing ",
+    course_title: "Blog & Article Writing",
     category: "content-writing",
     lessons: 18,
     students: 65,
@@ -231,8 +262,8 @@ export const Courses = [
     price: 70,
   },
   {
-    id: 19,
-    image: "/src/assets/courses/image-20.png",
+    id: 20, // كان مكرر 19 عندك
+    image: course20,
     avatar: avatar_user[3],
     course_title: "Copywriting Marketing",
     category: "content-writing",
@@ -242,4 +273,3 @@ export const Courses = [
     price: 70,
   },
 ];
-
