@@ -1,4 +1,9 @@
-import { TiStarFullOutline, TiStarOutline } from "react-icons/ti";
+import { LuCheck } from "react-icons/lu";
+import Stars from "../../../components/Stars";
+import { Reveal, Stagger, StaggerItem } from "../../../components/motion";
+import user1 from "../../../assets/users/user-1.jpg";
+import user2 from "../../../assets/users/user-2.jpg";
+import user3 from "../../../assets/users/user-3.jpg";
 import "./style.css";
 
 const learns = [
@@ -15,7 +20,7 @@ const reviews = [
     stars: 5,
     time: "6Min",
     comment: "تعلمت أشياء أقدر أطبقها على شغلي فوراً. المدرب ممتاز.",
-    avatar: "/src/assets/users/user-1.jpg",
+    avatar: user1,
   },
   {
     id: 2,
@@ -23,7 +28,7 @@ const reviews = [
     stars: 5,
     time: "20Min",
     comment: "كورس ممتاز، الشرح واضح والتطبيقات عملية جداً. أنصح به للمبتدئين.",
-    avatar: "/src/assets/users/user-2.jpg",
+    avatar: user2,
   },
   {
     id: 3,
@@ -31,50 +36,51 @@ const reviews = [
     stars: 5,
     time: "2Day",
     comment: "المدرب ممتاز.",
-    avatar: "/src/assets/users/user-3.jpg",
+    avatar: user3,
   },
 ];
 
-export default function LastSection() {
+export function Learn() {
   return (
-    <div className="LastSection">
-      <div className="container">
-        <div className="what-learn">
-          <h1>What you'll learn</h1>
-          <ul>
-            {learns.map((item, index) => (
-              <li key={index}>{item}</li>
-            ))}
-          </ul>
-        </div>
+      <section className="learn" aria-labelledby="learn-title">
+        <Reveal as="h2" id="learn-title">
+          What you&apos;ll learn
+        </Reveal>
+        <Stagger as="ul" className="learn__grid" stagger={0.07}>
+          {learns.map((item) => (
+            <StaggerItem as="li" key={item}>
+              <span aria-hidden>
+                <LuCheck />
+              </span>
+              {item}
+            </StaggerItem>
+          ))}
+        </Stagger>
+      </section>
+  );
+}
 
-        <div className="student-reviews">
-          <h1>Student Reviews</h1>
-          <div className="reviews-list">
-            {reviews.map((review) => (
-              <div key={review.id} className="review-item">
-                <img src={review.avatar} alt={review.name} />
-                <div className="review-content">
-                  <div className="review-header">
-                    <h3>{review.name}</h3>
-                    <div className="stars">
-                      {[1, 2, 3, 4, 5].map((s) =>
-                        s <= review.stars ? (
-                          <TiStarFullOutline key={s} className="filled" />
-                        ) : (
-                          <TiStarOutline key={s} />
-                        ),
-                      )}
-                    </div>
-                  </div>
-                  <p>{review.comment}</p>
+export function Reviews() {
+  return (
+      <section className="reviews" aria-labelledby="reviews-title">
+        <Reveal as="h2" id="reviews-title">
+          Student Reviews
+        </Reveal>
+        <Stagger className="reviews__list" stagger={0.1}>
+          {reviews.map((r) => (
+            <StaggerItem as="article" key={r.id} className="review">
+              <img src={r.avatar} alt="" loading="lazy" />
+              <div className="review__body">
+                <div className="review__head">
+                  <h3 dir="auto">{r.name}</h3>
+                  <Stars value={r.stars} size={14} />
+                  <time>{r.time}</time>
                 </div>
-                <span className="time">{review.time}</span>
+                <p dir="auto">{r.comment}</p>
               </div>
-            ))}
-          </div>
-        </div>
-      </div>
-    </div>
+            </StaggerItem>
+          ))}
+        </Stagger>
+      </section>
   );
 }

@@ -1,0 +1,119 @@
+.cinfo {
+  position: relative;
+  overflow: hidden;
+  padding-top: calc(var(--nav-h) + 24px);
+  padding-bottom: clamp(48px, 7vw, 96px);
+  margin-inline: clamp(0px, 1.5vw, 20px);
+  border-radius: 0 0 var(--r-xl) var(--r-xl);
+  background:
+    radial-gradient(45% 70% at 100% 0%, rgb(225 175 0 / 0.22), transparent 70%),
+    radial-gradient(40% 60% at 0% 100%, rgb(76 195 240 / 0.14), transparent 70%),
+    var(--navy-900);
+  color: var(--text-on-dark);
+}
+/* Dotted texture */
+.cinfo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgb(255 255 255 / 0.12) 1.2px, transparent 1.2px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(180deg, #000, transparent 85%);
+  -webkit-mask-image: linear-gradient(180deg, #000, transparent 85%);
+  pointer-events: none;
+}
+.cinfo .container {
+  position: relative;
+}
+
+.cinfo__crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  color: rgb(219 227 245 / 0.75);
+}
+.cinfo__crumbs a:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cinfo__crumbs span[aria-current] {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Leave room on the right for the sticky enrollment card to overlap */
+.cinfo__text {
+  max-width: min(720px, 100%);
+  margin-top: clamp(24px, 4vw, 48px);
+}
+.cinfo__tag {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: var(--r-pill);
+  background: var(--gold-500);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--navy-950);
+}
+.cinfo h1 {
+  margin-top: 18px;
+  font-size: clamp(2.4rem, 5.4vw, 4.4rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  color: #fff;
+}
+.cinfo__lead {
+  max-width: 56ch;
+  margin-top: 20px;
+  font-size: clamp(1.02rem, 1.3vw, 1.15rem);
+  color: var(--text-on-dark);
+}
+
+.cinfo__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+  margin-top: 28px;
+  font-size: 0.95rem;
+}
+.cinfo__meta li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.cinfo__meta li:first-child {
+  gap: 12px;
+}
+.cinfo__meta svg {
+  font-size: 1.15rem;
+  color: var(--gold-400);
+}
+.cinfo__meta li:first-child svg {
+  font-size: inherit;
+}
+.cinfo__meta strong {
+  color: #fff;
+}
+
+.cinfo__by {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+  font-size: 0.95rem;
+}
+.cinfo__by img {
+  width: 44px;
+  height: 44px;
+  border: 2px solid rgb(255 255 255 / 0.4);
+  border-radius: 50%;
+  object-fit: cover;
+}
+.cinfo__by strong {
+  color: #fff;
+}

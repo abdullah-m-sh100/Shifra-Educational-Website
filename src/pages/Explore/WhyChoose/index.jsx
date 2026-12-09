@@ -1,38 +1,56 @@
+import { LuHeadset, LuLayers, LuUserCheck } from "react-icons/lu";
+import { Reveal, Stagger, StaggerItem } from "../../../components/motion";
 import "./style.css";
-import image_1 from "../../../assets/why_choose_section/why-choose-1.png"
-import image_2 from "../../../assets/why_choose_section/why-choose-2.png"
-import image_3 from "../../../assets/why_choose_section/why-choose-3.png"
+
+const reasons = [
+  {
+    icon: LuUserCheck,
+    title: "Expert Instructors",
+    text: "Learn from practitioners who work in the field and know how to teach it.",
+  },
+  {
+    icon: LuLayers,
+    title: "Interactive Content",
+    text: "Lessons built around hands-on projects, so you practise as you learn.",
+  },
+  {
+    icon: LuHeadset,
+    title: "Fast technical support",
+    text: "Stuck on a lesson or a setting? Reach out and get unstuck quickly.",
+  },
+];
 
 export default function WhyChoose() {
-  let WhyChoose_info = [
-    {
-      image:image_1,
-      button: "Expert Instructors",
-    },
-    {
-      image: image_2,
-      button: "Interactive Content",
-    },
-    {
-      image: image_3,
-      button: "Fast technical support",
-    },
-  ];
-
   return (
-    <section className="choose_section">
-      <div className="container">
-        <h1>Why Choose Shifra?</h1>
-        <div className="choose_section_contents">
-          {WhyChoose_info.map((inf , index) => (
-            <div key={index} className="choose_section_card">
-              <div className="image">
-                <img src={inf.image} alt="" />
+    <section className="why on-dark" aria-labelledby="why-title">
+      <div className="container why__grid">
+        <Reveal className="why__intro">
+          <div className="section-head">
+            <span className="eyebrow">The Shifra difference</span>
+            <h2 id="why-title">Why Choose Shifra?</h2>
+            <p>
+              Practical education that fits your schedule and moves you toward
+              the career you want.
+            </p>
+          </div>
+        </Reveal>
+
+        <Stagger as="ol" className="why__list" stagger={0.12}>
+          {reasons.map(({ icon: Icon, title, text }, i) => (
+            <StaggerItem as="li" key={title} className="why__item">
+              <span className="why__num" aria-hidden>
+                0{i + 1}
+              </span>
+              <div className="why__body">
+                <h3>{title}</h3>
+                <p>{text}</p>
               </div>
-              <button>{inf.button}</button>
-            </div>
+              <span className="why__icon" aria-hidden>
+                <Icon />
+              </span>
+            </StaggerItem>
           ))}
-        </div>
+        </Stagger>
       </div>
     </section>
   );

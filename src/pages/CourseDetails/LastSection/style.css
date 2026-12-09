@@ -1,125 +1,93 @@
-.LastSection {
-  margin-top: 40px;
-  margin-bottom: 80px;
+.learn h2,
+.reviews h2 {
+  margin-bottom: 20px;
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  font-weight: 700;
 }
 
-.LastSection .what-learn h1,
-.LastSection .student-reviews h1 {
-  font-size: 1.6rem;
-  font-weight: 600;
-  color: #001b4a;
-  margin-bottom: 16px;
+/* ---------- What you'll learn ---------- */
+.learn__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
 }
-
-.LastSection .what-learn ul {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-bottom: 40px;
-}
-
-.LastSection .what-learn ul li {
-  font-size: 0.95rem;
-  color: #333;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.LastSection .what-learn ul li::before {
-  content: "•";
-  font-size: 1.2rem;
-  color: #1a1a2e;
-}
-
-.LastSection .student-reviews .reviews-list {
-  background: white;
-  border-radius: 14px;
-  border: 1px solid #e0e4f0;
-  overflow: hidden;
-}
-
-.LastSection .student-reviews .review-item {
+.learn__grid li {
   display: flex;
   align-items: flex-start;
   gap: 14px;
-  padding: 20px 24px;
-  border-bottom: 1px solid #eee;
-  position: relative;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--navy-900);
+}
+.learn__grid li span {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--gold-500);
+  color: var(--navy-950);
+  font-size: 1rem;
 }
 
-.LastSection .student-reviews .review-item:last-child {
-  border-bottom: none;
+/* ---------- Reviews ---------- */
+.reviews__list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
-
-.LastSection .student-reviews .review-item img {
+.review {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+.review > img {
+  flex-shrink: 0;
   width: 54px;
   height: 54px;
   border-radius: 50%;
   object-fit: cover;
-  flex-shrink: 0;
 }
-
-.LastSection .student-reviews .review-content {
+.review__body {
   flex: 1;
+  min-width: 0;
 }
-
-.LastSection .student-reviews .review-header {
+.review__head {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
-  margin-bottom: 6px;
+  gap: 6px 14px;
 }
-
-.LastSection .student-reviews .review-header h3 {
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: #1a1a2e;
-}
-
-.LastSection .student-reviews .stars {
-  display: flex;
-  gap: 2px;
-  color: #ddd;
+.review__head h3 {
+  font-family: var(--font-body);
   font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.review__head time {
+  margin-left: auto;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.review p {
+  margin-top: 8px;
+  color: var(--text);
 }
 
-.LastSection .student-reviews .stars .filled {
-  color: #FBBF24;
-}
-
-.LastSection .student-reviews .review-content p {
-  font-size: 0.88rem;
-  color: #555;
-  line-height: 1.6;
-}
-
-.LastSection .student-reviews .time {
-  font-size: 0.78rem;
-  color: #aaa;
-  flex-shrink: 0;
-}
-
-@media (max-width: 768px) {
-  .LastSection .student-reviews .review-item {
-    padding: 16px;
+@media (max-width: 640px) {
+  .learn__grid {
+    grid-template-columns: minmax(0, 1fr);
   }
-
-  .LastSection .student-reviews .review-item img {
-    width: 44px;
-    height: 44px;
-  }
-}
-
-@media (max-width: 480px) {
-  .LastSection .what-learn h1,
-  .LastSection .student-reviews h1 {
-    font-size: 1.3rem;
-  }
-
-  .LastSection .student-reviews .review-header {
-    flex-wrap: wrap;
+  .review {
+    padding: 18px;
   }
 }

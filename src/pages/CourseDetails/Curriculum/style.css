@@ -1,74 +1,81 @@
- .curriculum {
-  margin-top: 40px;
-}
-
- .curriculum h1 {
-  font-size: 1.8rem;
-  font-weight: 800;
-  color: #1a1a2e;
+.curriculum h2 {
   margin-bottom: 20px;
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  font-weight: 700;
 }
 
- .curriculum .curriculum-list {
-  border: 1px solid #e0e4f0;
-  border-radius: 14px;
+.curriculum__list {
   overflow: hidden;
-  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--surface);
 }
 
- .curriculum .curriculum-item {
+.lecture {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 18px 24px;
-  border-bottom: 1px solid #eee;
+  gap: 20px;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--line);
+  transition: background-color 0.25s;
 }
-
- .curriculum .curriculum-item:last-child {
+.lecture:last-child {
   border-bottom: none;
 }
-
- .curriculum .curriculum-item .left h3 {
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: #1a1a2e;
-  margin-bottom: 4px;
+.lecture:hover {
+  background: var(--navy-50);
 }
 
- .curriculum .curriculum-item .left span {
+.lecture__num {
+  flex-shrink: 0;
+  width: 2.2em;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--navy-200);
+  transition: color 0.25s;
+}
+.lecture:hover .lecture__num {
+  color: var(--gold-500);
+}
+
+.lecture__main {
+  flex: 1;
+  min-width: 0;
+}
+.lecture__main h3 {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+  line-height: 1.35;
+}
+.lecture__main p {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.lecture__preview {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: var(--r-pill);
+  background: var(--gold-100);
   font-size: 0.8rem;
-  color: #888;
+  font-weight: 700;
+  color: var(--navy-900);
 }
 
- .curriculum .curriculum-item .right span {
-  font-size: 0.9rem;
-  color: #555;
-  font-weight: 500;
-}
-
- .curriculum .curriculum-item .right .preview {
-  color: #888;
-  font-weight: 400;
-}
-
-@media (max-width: 768px) {
-   .curriculum .curriculum-item {
-    padding: 14px 16px;
-  }
-
-   .curriculum .curriculum-item .left h3 {
-    font-size: 0.88rem;
-  }
-}
-
-@media (max-width: 480px) {
-   .curriculum h1 {
-    font-size: 1.4rem;
-  }
-
-   .curriculum .curriculum-item {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
+@media (max-width: 520px) {
+  .lecture {
+    padding: 16px;
+    gap: 12px;
+    flex-wrap: wrap;
   }
 }
